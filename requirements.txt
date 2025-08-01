@@ -1,0 +1,8 @@
+flask
+twilio
+openai
+openai-whisper
+pydub
+ffmpeg-python
+requests
+streamlit
